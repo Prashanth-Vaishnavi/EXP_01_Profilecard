@@ -1,5 +1,5 @@
 import "./App.css";
-import Vaishnavi from "./components/vaishnavi";
+import Vaishnavi from "./components/Vaishnavi";
 
 
 function App() {
